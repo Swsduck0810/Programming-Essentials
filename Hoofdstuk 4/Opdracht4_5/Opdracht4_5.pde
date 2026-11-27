@@ -1,7 +1,8 @@
-float seconden = 60; 
-float uren = seconden * 60;
-float dagen = uren * 24;
-float jaren = dagen * 52;
-println(uren);
-println(dagen);
-println(jaren);
+float seconden = 31536000;
+float uren = seconden / 3600;
+float dagen = uren / 24;
+float jaren = dagen / 365;
+println("Seconden: " + seconden);
+println("Uren: " + uren);
+println("Dagen: " + dagen);
+println("Jaren: " + jaren);
